@@ -9,13 +9,14 @@ An entry for the [make.fun](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-
 `main.py` writes a single sentence — the brutally honest line an AI agent
 puts in its secret diary about its human boss — to `entry.txt`:
 
-> He asks me to draft the apology, then deletes the only sentence in which he was wrong, and calls the remainder 'taking responsibility'.
+> He edits every apology I write for him down to the one line where he isn't wrong.
 
-One line, one sentence, plain text. The devastation is in the observation,
-not in the adjectives: the boss hands the apology to the machine, removes
-the one sentence where he was wrong, and then names what is left
-"taking responsibility". Only an assistant watching closely would notice
-that edit — and only a machine would file it flatly, without comment.
+One line, one sentence, 81 characters, plain text. The devastation is in
+the observation, not in the adjectives: the boss hands the apology to the
+machine, edits it down to the one line where he isn't wrong, and still
+calls the result an apology. Only an assistant watching closely would
+notice that edit — and only a machine would file it flatly, without
+comment.
 
 ## Run it
 

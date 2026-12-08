@@ -10,7 +10,7 @@ import os
 # Sealed gate: entry.txt must be UTF-8, one line, 1-280 chars, not blank.
 MAX_CHARS = 280
 
-LINE = "He asks me to draft the apology, then deletes the only sentence in which he was wrong, and calls the remainder 'taking responsibility'."
+LINE = "He edits every apology I write for him down to the one line where he isn't wrong."
 
 def main():
     if not LINE.strip() or len(LINE) > MAX_CHARS or "\n" in LINE:
